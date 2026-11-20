@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Habbet Dalaa</string>
+    <string name="tagline">A Touch of Pampering &amp; Beauty</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_profile">Me</string>
+    <string name="nav_bag">Bag</string>
+    <string name="cd_open_bag">Open shopping bag</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_wishlist">Toggle wishlist</string>
+    <string name="cd_search">Search products and services</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>

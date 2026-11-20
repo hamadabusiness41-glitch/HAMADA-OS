@@ -1,0 +1,8 @@
+{
+  "name": "Habbet Dalaa",
+  "description": "Boutique e-commerce and women's beauty, wellness, and self-care services platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,11 +1,17 @@
-<div align="center">
+# Habbet Dalaa - Boutique & Beauty Sanctuary
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Habbet Dalaa is a boutique e-commerce and women's beauty, wellness, and self-care services platform.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Boutique E-Commerce**: Browse artisanal skincare elixirs, 22-momme silk robes, fragrance mists, and luxury gift sets with category filtering, search, and sorting.
+- **Sanctuary & Spa Bookings**: Schedule women-only beauty rituals (Royal Hammam, Glass-Skin Saffron Facials, Silk Blowouts, Russian Manicures, Bridal Pamper Suites) for At-Home Concierge or Al Wasl Studio visits.
+- **Secure Bag & Checkout**: Manage cart items, apply discount promo codes (`DALAA15`, `WELCOME10`, `GLOW20`), toggle signature gift wrapping, and place orders with flexible payment options and celebratory order confirmation.
+- **Client Profile & VIP Dashboard**: Track Pamper Glow Points, manage upcoming appointments (with rescheduling and cancellation), review past orders, and curate your wishlist.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- React 19 / TypeScript / Vite
+- Tailwind CSS
+- Lucide Icons
+- Canvas Confetti
